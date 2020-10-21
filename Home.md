@@ -1,4 +1,4 @@
-# Tietojärjestelmin hyödyntäminen
+# Tietojärjestelmien hyödyntäminen
 
 Opiskeluympäristö koostuu tietokantapalvelimista ja työasemista, joihin on asennettu tietojen yhdistelyyn, analysointiin ja raportointiin soveltuvia ohjelmistoja.
 
