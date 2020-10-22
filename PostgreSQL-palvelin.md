@@ -40,7 +40,8 @@ WSGIScriptAlias /pgadmin4 /usr/lib/python3.6/site-packages/pgadmin4-web/pgAdmin4
 	WSGIApplicationGroup %{GLOBAL}
 	<IfModule mod_authz_core.c>
 		# Apache 2.4
-		Require all granted
+                Require ip 127.0.0.1 192.168.196
+		 
 	</IfModule>
 	<IfModule !mod_authz_core.c>
 		# Apache 2.2
@@ -52,7 +53,7 @@ WSGIScriptAlias /pgadmin4 /usr/lib/python3.6/site-packages/pgadmin4-web/pgAdmin4
 	</IfModule>
 </Directory>
 ```
-> :bulb: Apachen dokumentaatiosta löytyy tarkempia tietoja version `2.4` [pääsynvalvonnan toteutuksesta](https://httpd.apache.org/docs/2.4/howto/access.html) ja vanhemman version `2.2` [pääsynvalvonta-asetuksista](https://httpd.apache.org/docs/2.4/mod/mod_access_compat.html#allow). Asennettu versio on `2.4.37`, joten `2.2` version asetuksia ei tarvittaisi lainkaan. `Require all granted` olisi riittävä asetus.
+> :bulb: Apachen dokumentaatiosta löytyy tarkempia tietoja version `2.4` [pääsynvalvonnan toteutuksesta](https://httpd.apache.org/docs/2.4/howto/access.html) ja vanhemman version `2.2` [pääsynvalvonta-asetuksista](https://httpd.apache.org/docs/2.4/mod/mod_access_compat.html#allow). Asennettu versio on `2.4.37`, joten `2.2` version asetuksia ei tarvittaisi lainkaan. Alkuperäinen `Require all granted` olisi yksinään riittävä asetus, mutta se sallisi liikenteen kaikista IP-osoitteista. Parempi tapa on sallia loopback:n ja paikallisen lähiverkon yhteydet. Määritys sallii vajaat osoitemerkinnät: `Require ip 192.168.196` tarkoittaa kaikkia 192.168.196 alkuisia IP-osoitteita. Myös merkintää `Require ip 192.168.196.0/24` olisi voitu käyttää.
 
 ## Käyttäjätunnukset
 Tietokantapalvelimen pääkäyttötunnus `postgres` salasana `Q2werty`
