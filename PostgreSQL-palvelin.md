@@ -20,11 +20,15 @@ Asennuksen jälkeen tehtiin muutoksia asetustiedostoihin TCP-liikenteen sallimis
 | pgadmin4.conf | /etc/httpd/conf.d/pgadmin4.conf
 
 ### Pääsynvalvonta-asetukset
-Työasemien yhteydet palvelimeen sallitaan lisäämällä `pg_hba.conf `-tiedostoon seuraavat rivit:
+Työasemien yhteydet palvelimeen sallitaan lisäämällä `pg_hba.conf`-tiedostoon seuraavat rivit:
 ```
-
+# IPV4 hosts from local network:
+host	all		all		192.168.196.0/24	md5
 ```
-
+Palvelin kuuntelee oletuksena vain `loopback`-osoitetta. Todellinen verkkokortti saadaan kuuntelemaan `TCP`-porttia `5432` muokkaamalla `postgresql.conf`-tiedostoa, jossa porttien kuuntelumääritys on kommenttina. `*`-merkinnällä palvelin määritellään kuuntelemaan kaikkia verkkokortteja:
+```
+listen_addresses = '*'
+```
 
 ## Käyttäjätunnukset
 Tietokantapalvelimen pääkäyttötunnus `postgres` salasana `Q2werty`
