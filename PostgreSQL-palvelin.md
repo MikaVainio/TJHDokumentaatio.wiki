@@ -52,7 +52,8 @@ WSGIScriptAlias /pgadmin4 /usr/lib/python3.6/site-packages/pgadmin4-web/pgAdmin4
 	WSGIApplicationGroup %{GLOBAL}
 	<IfModule mod_authz_core.c>
 		# Apache 2.4
-                Require ip 127.0.0.1 192.168.196
+                Require local
+                Require ip 192.168.196
 		 
 	</IfModule>
 	<IfModule !mod_authz_core.c>
