@@ -11,13 +11,16 @@ Asennuksessa poistettiin CentOS:n alkuperäinen Postgresql-moduli ennen virallis
 [Kattava asennusohje](https://www.enterprisedb.com/edb-docs/static/docs/epas/12/EDB_Postgres_Advanced_Server_Installation_Guide_Linux_v12.pdf) EDB:n PostgreSQL Advanced Server -jakelusta sisältää runsaasti taustatietoja Linux-alustalle asentamisesta.
 
 ## Asennustiedot
+Asennuksessa luodaan PostgreSQL-palvelin ja sen hallintakäyttöliittymäksi asennetaan PGAmin4-sovellus, joka toimii selainpohjaisesti. Tätä tarkoitusta varten asennus luo Apache2-palvelimen web-palvelua varten. 
+
 | Ohjelmisto | Versio | 
 |---|---|
-| Postgresql | 12.4 | 
+| PostgreSQL | 12.4 | 
 | PGAdmin4 | 4.27 |
 | Apache2 | 2.4.37 |
 
-PostgreSQL-palvelimen tärkeimmät hakemistot ovat `/usr/pgsql-12`, josta löytyvät esim. binääritiedosto ja `/var/lib/pgsql/12`, josta löytyvät datatiedostot. Datahakemiston polku on `/var/lib/pgsql/12/data` ja varmistushakemisto on `/var/lib/pgsql/12/backups`
+PostgreSQL-palvelimen tärkeimmät hakemistot ovat `/usr/pgsql-12`, josta löytyvät esim. binääritiedostot ja `/var/lib/pgsql/12`, josta löytyvät datatiedostot. Datahakemiston polku on `/var/lib/pgsql/12/data` ja varmistushakemisto on `/var/lib/pgsql/12/backups`
+> :bulb: PostgreSQL-palveluiden asetukset ja hakemistot selviävät helpoiten SQL-komentojen avulla. `SHOW data_directory`-komennolla selvitetään datahakemiston sijainti. `SELECT * FROM pg_catalog.pg_config`-komennolla selviävää lähes kaikkien muiden hakemistojen sijainnit.
 
 ## Asennuksen jälkeiset muutokset
 Asennuksen jälkeen tehtiin muutoksia asetustiedostoihin TCP-liikenteen sallimiseksi paikallisesta lähiverkosta. Muutetut tiedostot ilmenevät alla olevasta taulukosta:
