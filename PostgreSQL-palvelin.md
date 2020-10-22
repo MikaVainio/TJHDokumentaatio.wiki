@@ -20,7 +20,7 @@ Asennuksessa luodaan PostgreSQL-palvelin ja sen hallintakäyttöliittymäksi ase
 | Apache2 | 2.4.37 |
 
 PostgreSQL-palvelimen tärkeimmät hakemistot ovat `/usr/pgsql-12`, josta löytyvät esim. binääritiedostot ja `/var/lib/pgsql/12`, josta löytyvät datatiedostot. Datahakemiston polku on `/var/lib/pgsql/12/data` ja varmistushakemisto on `/var/lib/pgsql/12/backups`
-> :bulb: PostgreSQL-palveluiden asetukset ja hakemistot selviävät helpoiten SQL-komentojen avulla. `SHOW data_directory`-komennolla selvitetään datahakemiston sijainti. `SELECT * FROM pg_catalog.pg_config`-komennolla selviävää lähes kaikkien muiden hakemistojen sijainnit.
+> :bulb: PostgreSQL-palveluiden asetukset ja hakemistot selviävät helpoiten SQL-komentojen avulla. `SHOW data_directory`-komennolla selvitetään datahakemiston sijainti. `SELECT * FROM pg_catalog.pg_config`-komennolla selviävät lähes kaikkien muiden hakemistojen sijainnit.
 
 Jos web-palvelinta halutaan käyttää myös muuhun kuin PGAdmin4:n toimintoihin, se on mahdollista. Web-sivujen hakemisto on `/var/www/html/`. Määrittelyt, kuten juuri URL:n poistaminen käytöstä, voidaan tehdä tiedostossa `/etc/httpd/conf.d/welcome.conf`.
 ## Asennuksen jälkeiset muutokset
