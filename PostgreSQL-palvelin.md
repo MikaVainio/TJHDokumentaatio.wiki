@@ -29,6 +29,30 @@ Palvelin kuuntelee oletuksena vain `loopback`-osoitetta. Todellinen verkkokortti
 ```
 listen_addresses = '*'
 ```
+`Apache 2`-webpalvelimen käyttöoikeudet luotiin kopioimalla mallitiedosto `pgadmin4.conf.sample` konfiguraatiotiedostoksi `pgadmin4.conf`. Tiedostoon lisättiin sallituiksi IP-osoitteiksi paikallisen lähiverkon osoitteet. Konfiguraatio on kokonaisuudessaan seuraava:
+```
+LoadModule wsgi_module modules/mod_wsgi.so
+WSGIDaemonProcess pgadmin processes=1 threads=25
+WSGIScriptAlias /pgadmin4 /usr/lib/python3.6/site-packages/pgadmin4-web/pgAdmin4.wsgi
+
+<Directory /usr/lib/python3.6/site-packages/pgadmin4-web/>
+	WSGIProcessGroup pgadmin
+	WSGIApplicationGroup %{GLOBAL}
+	<IfModule mod_authz_core.c>
+		# Apache 2.4
+		Require all granted
+	</IfModule>
+	<IfModule !mod_authz_core.c>
+		# Apache 2.2
+		Order Deny,Allow
+		Deny from All
+		Allow from 127.0.0.1
+		Allow from ::1
+		Allow from 192.168.196.0/24
+	</IfModule>
+</Directory>
+```
+> :bulb: Apachen dokumentaatiosta löytyy tarkempia tietoja version `2.4` [pääsynvalvonnan toteutuksesta](https://httpd.apache.org/docs/2.4/howto/access.html) ja vanhemman version `2.2` [pääsynvalvonta-asetuksista](https://httpd.apache.org/docs/2.4/mod/mod_access_compat.html#allow). Asennettu versio on `2.4.37`, joten `2.2` version asetuksia ei tarvittaisi lainkaan. `Require all granted` olisi riittävä asetus.
 
 ## Käyttäjätunnukset
 Tietokantapalvelimen pääkäyttötunnus `postgres` salasana `Q2werty`
