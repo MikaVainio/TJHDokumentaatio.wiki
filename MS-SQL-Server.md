@@ -14,5 +14,15 @@ SQL Reporting service | sqlreporting | Q2werty
 
 # Microsoft SQL Server
 Tietokantapalvelimen versio on `15.00.2000`.
+
 Datahakemiston polku on `C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\`
+
 Varmistushakemiston polku on `C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Backup\`
+
+## Database Engine
+
+| Product | Instance | Instance ID | Feature | Language | Edition | Version| Clustered | Configured |
+|---|---|---|---|---|---|---|---|---|
+| Microsoft SQL Server 2019 | MSSQLSERVER | MSSQL15.MSSQLSERVER | Database Engine Services | 1033 | Enterprise Edition | 15.0.2000.5 | No | Yes |
+
+> :bulb: Asennetut palvelut voi selvittää käyttämällä `SQL Server Installation Center` -sovelluksen työkaluja: `Tools - Installed SQL Server features report` Jos palvelut asennetaan kaikki samalla kerralla on järkevää tallentaa asennusraportti dokumentaatiota varten. 
