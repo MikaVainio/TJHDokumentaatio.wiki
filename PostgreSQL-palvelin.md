@@ -78,5 +78,5 @@ Root-tunnus | root | Q2werty
 Asentajan pääkäyttötunnus | mikav | Q2werty
 PostgreSQL:n Linux käyttäjä | postgres | Q2werty
 Tietokantapalvelimen pääkäyttäjä | postgres | Q2werty
-PGADmin4-käyttäjätunnus | mika.vainio@raseko.fi | Q2werty
+PGAdmin4-käyttäjätunnus | mika.vainio@raseko.fi | Q2werty
 
