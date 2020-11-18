@@ -89,3 +89,7 @@ PostgreSQL:n Linux käyttäjä | postgres | Q2werty
 Tietokantapalvelimen pääkäyttäjä | postgres | Q2werty
 PGAdmin4-käyttäjätunnus | mika.vainio@raseko.fi | Q2werty
 
+## PGAdmin asetukset
+Hallintasovellus on suunniteltu toimimaan useamman valmistajan Postgresql-jakelun kanssa. Sovelluksen asennuksen jälkeen on muistettava lisätä tieto binääritiedostojen sijainnista. Asetuksia päästään muuttamaan PGAdmin-käyttöliittymästä `File - Preferences`.
+
+![Binääritiedostojen hakemiston määritys](https://github.com/MikaVainio/TJHDokumentaatio/blob/master/Docs/binPolku.png)
