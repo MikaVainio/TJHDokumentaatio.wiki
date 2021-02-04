@@ -16,7 +16,7 @@ Tee raporttiin kaavio, josta selviää kuka tilaajista on suurin tukihenkilöide
 ![Treemap-kaavio](https://github.com/MikaVainio/TJHDokumentaatio/blob/master/teht4Teemap.PNG)
 
 # 5. Tehtävä - Sankey-kaavio
-Lisää PowerBi-raporttiin `Get More Visuals`-työkalulla Tietohallinto-kaaviotyökalu ja luo kaavio tietokannan `SankeyTH`-näkymästä. Sen pitäisi näyttää graafisesti, mihin tukihenkilöiden työaika on mennyt.
+Lisää PowerBi-raporttiin `Get More Visuals`-työkalulla Sankey Chart-kaaviotyökalu ja luo silla kaavio tietokannan `Tietohallinto ` `SankeyTH`-näkymästä. Sen pitäisi näyttää graafisesti, mihin tukihenkilöiden työaika on mennyt.
 
 ![Malli Sankey-kaaviosta](https://github.com/MikaVainio/TJHDokumentaatio/blob/master/Teht5Sankey.PNG)
 
