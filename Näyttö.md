@@ -6,7 +6,7 @@ Tuo tiedot `Hallitus.csv`-tiedostosta tietokannan `Tietohallinto` tauluun `Halli
 Muodosta Excelin tyhjästä työkirjasta yhteys `Tietohallinto`-tietokantaan ja lataa `Henkilökunta`-taulun tiedot laskentataulukkoon. Tallenna laskentataulukko nimellä `Henkilöstö.xlsx`, jotta sitä voidaan katsoa arviointitilaisuudessa. 
 
 # 3. Tehtävä - PowerBi-yhteys tietokantaan
-Luo PowerBi Desktop ohjelmalla `tjhw10.firma.intra`-työasemassa uusi raportti, jossa on **taulukkomuodossa** kerrottu kuinka monta työtuntia kukin tukihenkilö  on käyttänyt eri tietojärjestelmiin. Tukihenkilöiden nimet löytyvät `ICT-tunnukset`-taulusta, Järjestelmien nimet `Järjestelmät`-taulusta ja työtunnit `Kirjaukset`-taulusta. Tallenna raportti nimellä `TyöajanSeuranta.pbix`
+Luo PowerBi Desktop ohjelmalla `tjhw10.firma.intra`-työasemassa uusi raportti, jossa on **taulukkomuodossa** kerrottu kuinka monta työtuntia kukin tukihenkilö  on käyttänyt eri tietojärjestelmiin. Tukihenkilöiden nimet löytyvät `Henkilökunta`-taulusta, Järjestelmien nimet `Järjestelmät`-taulusta ja työtunnit `Kirjaukset`-taulusta. Tallenna raportti nimellä `TyöajanSeuranta.pbix`
 
 ![Taulukkomalli](https://github.com/MikaVainio/TJHDokumentaatio/blob/master/Teht3Talukko.PNG)
 
